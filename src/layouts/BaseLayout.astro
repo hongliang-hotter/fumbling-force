@@ -9,7 +9,20 @@
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>BookBites</title>	
+
+		<link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#fff000" />
 	</head>
+	<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js')
+        .then((reg) => console.log('SW 注册成功', reg.scope))
+        .catch((err) => console.log('SW 注册失败', err));
+    });
+  }
+    </script> 
+	<!-- 以上是service worker  -->
 	<body>
 		<header>
 			<h3>Book Bites</h3>
@@ -77,7 +90,7 @@
 	}
 	.likes{
 		border-top: 1px dashed rgb(135, 135, 215);
-		background-color: #f9f6fc;
+		background-color: #f8f8f6;
 		margin-top:40px;
 		display:flex;
 		padding:10px;
