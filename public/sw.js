@@ -1,19 +1,19 @@
-let CACHE_VERSION= 6;
+let CACHE_VERSION= 7;
 let CACHE_MANE = 'cache_v'+ CACHE_VERSION;
 let CACHE_URLS = [
     '/',
-    '/books',
-    '/about',
-    '/products',
+    '/books/',
+    '/about/',
+    '/products/',
     '/favicon.ico',
     '/favicon.svg',
     '/icon-192.png',
     '/icon-512.png',
-    '/books/assassins-apprentice',
-    '/books/the-blade-itself',
-    '/books/the-final-empire',
-    '/books/the-name-of-the-wind',
-    '/books/the-will-of-the-many',
+    '/books/assassins-apprentice/',
+    '/books/the-blade-itself/',
+    '/books/the-final-empire/',
+    '/books/the-name-of-the-wind/',
+    '/books/the-will-of-the-many/',
     ]
 
 

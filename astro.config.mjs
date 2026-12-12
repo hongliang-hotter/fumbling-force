@@ -11,6 +11,7 @@ export default defineConfig({
     //  这是动态页面用的适配器，在用了Service worker 后，书的详情页，显示不了所以改成static
     //  output: 'server' ,
       //  adapter: netlify(),这是动态页面用的适配器
+      trailingSlash: 'always',  // ← 统一加尾斜杠
   integrations: [react()]
 });
 
