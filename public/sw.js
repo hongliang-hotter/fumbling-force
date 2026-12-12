@@ -1,4 +1,4 @@
-let CACHE_VERSION= 7;
+let CACHE_VERSION= 8;
 let CACHE_MANE = 'cache_v'+ CACHE_VERSION;
 let CACHE_URLS = [
     '/',
