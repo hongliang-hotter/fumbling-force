@@ -1,14 +1,14 @@
-let CACHE_VERSION= 8;
+let CACHE_VERSION= 9;
 let CACHE_MANE = 'cache_v'+ CACHE_VERSION;
 let CACHE_URLS = [
     '/',
     '/books/',
     '/about/',
     '/products/',
-    '/favicon.ico',
+    '/favicon-v2.ico',
     '/favicon.svg',
-    '/icon-192.png',
-    '/icon-512.png',
+    '/icon-192-v2.png',
+    '/icon-512-v2.png',
     '/books/assassins-apprentice/',
     '/books/the-blade-itself/',
     '/books/the-final-empire/',
